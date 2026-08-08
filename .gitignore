@@ -1,0 +1,10 @@
+.env
+.env.example
+.venv/
+__pycache__/
+*.py[cod]
+data/knowledge.json
+data/uploads/
+data/admin_sources/*
+!data/admin_sources/.gitkeep
+/.vs

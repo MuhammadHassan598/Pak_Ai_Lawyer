@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pak AI Lawyer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="crest">§</span><div><strong>Pak AI Lawyer</strong><small>Legal information assistant</small></div></div>
+      <div id="connection" class="status checking">Checking Ollama…</div>
+      <section class="kb">
+        <p class="eyebrow">Knowledge base</p>
+        <h2>Ground answers in trusted sources</h2>
+        <p>Only an administrator can add verified laws and judgments to the permanent source library.</p>
+      </section>
+      <div class="notice"><strong>Not legal advice.</strong> Verify important matters with a licensed Pakistani advocate, especially deadlines or emergencies.</div>
+    </aside>
+    <section class="chat-panel">
+      <header><div><p class="eyebrow">Pakistan legal information</p><h1>How can I help?</h1></div><button id="clear" aria-label="Clear chat">New chat</button></header>
+      <div id="messages" class="messages">
+        <article class="message assistant"><div class="avatar">§</div><div class="bubble"><p>Assalam-o-alaikum. I can help explain Pakistan-related legal topics and procedures. I’ll use your uploaded sources where available, and I’ll say clearly when something needs verification.</p><div class="suggestions"><button>What should a rent agreement include?</button><button>How does bail work in Pakistan?</button><button>What documents are needed for property transfer?</button></div></div></article>
+      </div>
+      <form id="composer"><label class="clip" title="Attach a document or image for this question"><input id="chat-file" type="file" accept=".txt,.md,.pdf,.png,.jpg,.jpeg,.webp">Upload</label><textarea id="question" rows="1" placeholder="Ask a Pakistan legal question…" aria-label="Legal question"></textarea><button id="send" type="submit">Send <span>↗</span></button></form>
+      <p id="attachment-name" class="attachment-name"></p>
+      <p class="footer">Answers are informational and may not reflect the latest law. </p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
